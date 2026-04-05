@@ -1,0 +1,17 @@
+#!/usr/bin/make -f
+%:
+	dh $@
+
+override_dh_auto_build:
+	$(MAKE)
+
+override_dh_auto_install:
+	mkdir -p debian/nfsqa-cthon04/opt/nfsqa/cthon04
+	cp -a basic general special lock debian/nfsqa-cthon04/opt/nfsqa/cthon04/
+	cp -a runtests tests.init server debian/nfsqa-cthon04/opt/nfsqa/cthon04/ 2>/dev/null || true
+	cp -a Makefile debian/nfsqa-cthon04/opt/nfsqa/cthon04/
+	mkdir -p debian/nfsqa-cthon04/usr/bin
+	install -m 755 ../nfsqa-cthon04-run debian/nfsqa-cthon04/usr/bin/
+
+override_dh_auto_test:
+	# Skip tests during build

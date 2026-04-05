@@ -1,0 +1,14 @@
+Source: nfsqa-cthon04
+Section: misc
+Priority: optional
+Maintainer: NextNFS QA <nfsqa@localhost>
+Build-Depends: debhelper (>= 13), gcc, make, libc6-dev, git
+Standards-Version: 4.6.0
+
+Package: nfsqa-cthon04
+Architecture: any
+Depends: nfs-common, ${shlibs:Depends}, ${misc:Depends}
+Description: Connectathon NFS test suite (cthon04)
+ Classic NFS interoperability test suite covering basic filesystem
+ operations, general load tests, special edge cases, and network
+ file locking. Requires kernel NFS mount.

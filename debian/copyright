@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: cthon04
+Source: https://github.com/phdeniel/cthon04
+
+Files: *
+Copyright: 1993-2024 Sun Microsystems, Connectathon contributors
+License: BSD-3-Clause

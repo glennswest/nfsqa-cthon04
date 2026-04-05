@@ -1,0 +1,4 @@
+#!/bin/bash
+set -euo pipefail
+cd /opt/nfsqa/cthon04
+exec ./runtests "$@"
